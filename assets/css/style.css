@@ -342,11 +342,8 @@ h1, h2, h3 { font-family: var(--font-serif); font-weight: 500; line-height: 1.2;
   display: flex;
   justify-content: space-between;
   gap: 24px;
-  padding: 22px 24px;
-  background: var(--surface);
-  border: 1px solid var(--border);
-  border-radius: var(--radius);
-  box-shadow: var(--shadow);
+  padding: 2px 0 2px 20px;
+  border-left: 3px solid var(--accent);
 }
 .edu__inst { font-size: 1.2rem; margin: 0 0 4px; }
 .edu__degree { margin: 0 0 2px; font-weight: 500; }
